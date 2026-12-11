@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "subject": "대수",
+    "title": "지수함수와 로그함수",
+    "description": "지수와 로그의 뜻과 성질, 지수함수·로그함수의 그래프와 활용",
+    "imgSrc": "https://raw.githubusercontent.com/ryujeeKim/final_mobile/main/algebra.png"
+  },
+  {
+    "id": 2,
+    "subject": "대수",
+    "title": "삼각함수",
+    "description": "일반각과 호도법, 삼각함수의 뜻과 그래프, 사인법칙과 코사인법칙",
+    "imgSrc": "https://raw.githubusercontent.com/ryujeeKim/final_mobile/main/algebra.png"
+  },
+  {
+    "id": 3,
+    "subject": "대수",
+    "title": "수열",
+    "description": "등차수열과 등비수열, 수열의 합, 수학적 귀납법",
+    "imgSrc": "https://raw.githubusercontent.com/ryujeeKim/final_mobile/main/algebra.png"
+  },
+  {
+    "id": 4,
+    "subject": "미적분Ⅰ",
+    "title": "함수의 극한과 연속",
+    "description": "함수의 극한과 극한의 성질, 함수의 연속",
+    "imgSrc": "https://raw.githubusercontent.com/ryujeeKim/final_mobile/main/calculus1.png"
+  },
+  {
+    "id": 5,
+    "subject": "미적분Ⅰ",
+    "title": "미분",
+    "description": "미분계수와 도함수, 도함수의 활용(접선, 증가·감소, 극대·극소)",
+    "imgSrc": "https://raw.githubusercontent.com/ryujeeKim/final_mobile/main/calculus1.png"
+  },
+  {
+    "id": 6,
+    "subject": "미적분Ⅰ",
+    "title": "적분",
+    "description": "부정적분과 정적분, 정적분의 활용(넓이, 속도와 거리)",
+    "imgSrc": "https://raw.githubusercontent.com/ryujeeKim/final_mobile/main/calculus1.png"
+  },
+  {
+    "id": 7,
+    "subject": "확률과 통계",
+    "title": "경우의 수",
+    "description": "순열과 조합, 중복순열과 중복조합, 이항정리",
+    "imgSrc": "https://raw.githubusercontent.com/ryujeeKim/final_mobile/main/statistics.png"
+  },
+  {
+    "id": 8,
+    "subject": "확률과 통계",
+    "title": "확률",
+    "description": "확률의 뜻과 덧셈정리, 조건부확률과 곱셈정리",
+    "imgSrc": "https://raw.githubusercontent.com/ryujeeKim/final_mobile/main/statistics.png"
+  },
+  {
+    "id": 9,
+    "subject": "확률과 통계",
+    "title": "통계",
+    "description": "확률변수와 확률분포, 이항분포와 정규분포, 통계적 추정",
+    "imgSrc": "https://raw.githubusercontent.com/ryujeeKim/final_mobile/main/statistics.png"
+  }
+]
